@@ -1,0 +1,14 @@
+Alembic is configured against SIGNAL SQLAlchemy metadata.
+
+Local development uses `Base.metadata.create_all` on startup.
+
+To generate a real migration after model changes:
+
+```
+cd backend
+source .venv/bin/activate
+alembic revision --autogenerate -m "describe change"
+alembic upgrade head
+```
+
+When moving to PostgreSQL, point `SIGNAL_DATABASE_URL` at Postgres and run `alembic upgrade head` after replacing the empty baseline with a full autogenerate on a fresh database.

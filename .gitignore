@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local database and runtime files
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend output and dependencies
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/*.tsbuildinfo
+# Preserve former nested frontend Git metadata during the monorepo handoff.
+frontend/.git-backup/
+backend/app/scheduler/jobs.py.pre-split.bak
+frontend/components/AppShell.tsx.pre-editorial.bak

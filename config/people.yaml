@@ -1,0 +1,104 @@
+# Watchlist for Social Intelligence.
+# SIGNAL never scrapes X. It flags curated reporting that mentions these people.
+
+people:
+  - name: Sam Altman
+    aliases: [Samuel Altman, "@sama"]
+    roles: [CEO, AI]
+    organisation: OpenAI
+  - name: Jensen Huang
+    aliases: [Jen-Hsun Huang]
+    roles: [CEO, Hardware]
+    organisation: NVIDIA
+  - name: Satya Nadella
+    aliases: []
+    roles: [CEO]
+    organisation: Microsoft
+  - name: Marc Andreessen
+    aliases: [pmarca]
+    roles: [Venture capitalist]
+    organisation: Andreessen Horowitz
+  - name: Paul Graham
+    aliases: [pg]
+    roles: [Founder, Essayist]
+    organisation: Y Combinator
+  - name: Ray Dalio
+    aliases: []
+    roles: [Investor, Economist]
+    organisation: Bridgewater
+  - name: Howard Marks
+    aliases: []
+    roles: [Investor]
+    organisation: Oaktree
+  - name: Sundar Pichai
+    aliases: []
+    roles: [CEO]
+    organisation: Google
+  - name: Elon Musk
+    aliases: []
+    roles: [CEO]
+    organisation: Tesla / SpaceX / xAI
+  - name: Dario Amodei
+    aliases: []
+    roles: [CEO, AI]
+    organisation: Anthropic
+  - name: Demis Hassabis
+    aliases: []
+    roles: [CEO, AI research]
+    organisation: Google DeepMind
+  - name: Yann LeCun
+    aliases: []
+    roles: [AI researcher]
+    organisation: Meta / NYU
+  - name: Ilya Sutskever
+    aliases: []
+    roles: [AI researcher]
+    organisation: Safe Superintelligence
+  - name: Warren Buffett
+    aliases: []
+    roles: [Investor]
+    organisation: Berkshire Hathaway
+  - name: Jerome Powell
+    aliases: [Jay Powell]
+    roles: [Central banker]
+    organisation: Federal Reserve
+  - name: Nirmala Sitharaman
+    aliases: []
+    roles: [Government]
+    organisation: Ministry of Finance, India
+  - name: Narendra Modi
+    aliases: []
+    roles: [Government]
+    organisation: Government of India
+  - name: Falguni Nayar
+    aliases: []
+    roles: [Founder, CEO]
+    organisation: Nykaa
+  - name: Nandan Nilekani
+    aliases: []
+    roles: [Founder]
+    organisation: Infosys / EkStep
+  - name: Kunal Shah
+    aliases: []
+    roles: [Founder, Investor]
+    organisation: CRED
+  - name: Sachin Bansal
+    aliases: []
+    roles: [Founder]
+    organisation: Flipkart / Navi
+  - name: Mukesh Ambani
+    aliases: []
+    roles: [CEO]
+    organisation: Reliance Industries
+  - name: Ratan Tata
+    aliases: []
+    roles: [Industrialist]
+    organisation: Tata
+  - name: Shivon Zilis
+    aliases: []
+    roles: [AI, Investor]
+    organisation: Neuralink
+  - name: Reid Hoffman
+    aliases: []
+    roles: [Venture capitalist]
+    organisation: Greylock / LinkedIn

@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: signal-api
+    runtime: python
+    plan: free
+    region: singapore
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: SIGNAL_ENV
+        value: production
+      - key: SIGNAL_AI_ENABLED
+        value: "false"
+      - key: SIGNAL_MIN_PUBLICATION_SCORE
+        value: "80"
+      - key: SIGNAL_SCHEDULER_TIMEZONE
+        value: Asia/Kolkata
+      - key: SIGNAL_DATABASE_URL
+        value: sqlite:////tmp/signal.db

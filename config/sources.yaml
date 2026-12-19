@@ -1,0 +1,117 @@
+# Personal, non-commercial RSS sources. Only fetch the published feeds below;
+# article pages are never fetched to defeat paywalls or access controls.
+sources:
+  - slug: times-of-india-top-stories
+    name: Times of India
+    source_type: rss
+    category: india
+    homepage_url: https://timesofindia.indiatimes.com/
+    feed_url: https://timesofindia.indiatimes.com/rssfeedstopstories.cms
+    country: IN
+    language: en
+    credibility: 78
+    enabled: true
+    collection_interval_minutes: 30
+    notes: Official Top Stories RSS for personal use; link directly to TOI.
+    extra:
+      max_article_age_hours: 36
+      publisher_group: times_internet
+      analysis_allowed: true
+
+  - slug: cnbc-top
+    name: CNBC
+    source_type: rss
+    category: finance
+    homepage_url: https://www.cnbc.com/
+    feed_url: https://www.cnbc.com/id/100003114/device/rss/rss.html
+    country: US
+    language: en
+    credibility: 86
+    enabled: true
+    collection_interval_minutes: 30
+    notes: Public CNBC Top News RSS; retain feed summary and direct link only; do not fetch CNBC Pro articles.
+    extra:
+      max_article_age_hours: 36
+      publisher_group: cnbc
+      analysis_allowed: true
+
+  - slug: marketwatch-top
+    name: MarketWatch
+    source_type: rss
+    category: finance
+    homepage_url: https://www.marketwatch.com/
+    feed_url: https://feeds.content.dowjones.io/public/rss/mw_topstories
+    country: US
+    language: en
+    credibility: 82
+    enabled: true
+    collection_interval_minutes: 30
+    notes: MarketWatch permits individual personal non-commercial RSS use; display its unchanged headline with direct link and attribution only.
+    extra:
+      max_article_age_hours: 36
+      publisher_group: dow_jones
+      headline_only: true
+      analysis_allowed: false
+
+  - slug: economic-times
+    name: The Economic Times
+    source_type: rss
+    category: finance
+    homepage_url: https://economictimes.indiatimes.com/
+    feed_url: https://economictimes.indiatimes.com/rssfeedsdefault.cms
+    country: IN
+    language: en
+    credibility: 84
+    enabled: true
+    collection_interval_minutes: 30
+    notes: Official ET Home RSS excerpts for personal use; direct links to ET. No paywalled page fetching.
+    extra:
+      max_article_age_hours: 36
+      publisher_group: times_internet
+      analysis_allowed: true
+
+  - slug: techcrunch
+    name: TechCrunch
+    source_type: rss
+    category: entrepreneurship
+    homepage_url: https://techcrunch.com/
+    feed_url: https://techcrunch.com/feed/
+    country: US
+    language: en
+    credibility: 78
+    enabled: true
+    collection_interval_minutes: 60
+    notes: Official RSS only. Preserve feed wording, add TechCrunch attribution and direct links, and never fetch article pages.
+    extra:
+      max_article_age_hours: 36
+      publisher_group: techcrunch
+      analysis_allowed: false
+      feed_display_verbatim: true
+
+  - slug: hacker-news
+    name: Hacker News
+    source_type: hackernews
+    category: research
+    homepage_url: https://news.ycombinator.com/
+    feed_url: https://hacker-news.firebaseio.com/v0/topstories.json
+    country: US
+    language: en
+    credibility: 74
+    enabled: false
+    collection_interval_minutes: 180
+    notes: Existing official public Firebase API; retained as a disabled source definition.
+
+  - slug: reuters
+    name: Reuters
+    source_type: rss
+    category: global_affairs
+    homepage_url: https://www.reuters.com/
+    feed_url: null
+    country: US
+    language: en
+    credibility: 93
+    enabled: false
+    collection_interval_minutes: 30
+    notes: Disabled. Public Reuters RSS is discontinued; current Reuters Connect feeds are authenticated and terms prohibit automated scraping, AI use, and caching. Enable only with a license that expressly permits this processing.
+    extra:
+      analysis_allowed: false
