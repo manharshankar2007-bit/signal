@@ -10,6 +10,8 @@ services:
     healthCheckPath: /api/health
     autoDeploy: true
     envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.11"
       - key: SIGNAL_ENV
         value: production
       - key: SIGNAL_AI_ENABLED
